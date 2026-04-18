@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>chapter four: Css selectors </title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<style>
+    *{
+        background-color: rgb(156, 156, 24);
+    }
+    #title{
+        text-align: center;
+        font-size: 25px;
+        color: red;
+        background-color: #ff0;
+        padding: 20px;
+    }
+
+    .note{
+        color: rgb(17, 28, 92);
+        background-color: hsl(322, 41%, 54%);
+        text-align: center;
+    }
+
+    main p{
+        background-color: rgb(15, 119, 84);
+        color: rgb(31, 20, 5);
+        text-align: center;
+    }
+
+    span{
+        font-weight: bold;
+        color: hsl(156, 87%, 12%);
+        
+    }
+</style>
+
+
+<body>
+<header>
+<h1 id="title">CSS Practice</h1>
+<p class="note">This is a note</p>
+</header>
+    <nav>
+        <a href="index.html">Task1(Element Selector)</a><br>
+        <a href="task2.html">Task2(Class Selector)</a><br>
+        <a href="task3.html">Task3(ID Selector)</a><br>
+        <a href="task4.html">Task4(Descendant Selector)</a><br>
+        <a href="task5.html">Task5(Universal & Mixed Selectors)</a>
+    </nav>
+<main>
+<p>This is inside main</p>
+</main>
+<p>This is outside main</p>
+<p>Video provides a powerful way to help you prove your point.
+<span>When you click Online </span>Video, you can paste in the
+embed code for the video you want to add. You can also type a keyword
+to search online for the video that best fits your document.</p>
+</body>
+</html>

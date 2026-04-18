@@ -1,0 +1,17 @@
+body{
+    background-color: burlywood;
+
+}
+*{
+    margin: 0%;
+}
+
+nav{
+    margin-left: 10px;
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+
+a{
+    text-decoration: none;
+} 
